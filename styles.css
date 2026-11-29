@@ -184,6 +184,11 @@ section { scroll-margin-top: 72px; }
 }
 .feature-media .phone { width: min(260px, 42vw); }
 .feature-media .phone.small { width: min(220px, 36vw); margin-top: 48px; }
+/* A PDF page from the Insights report: always white paper, like the PDF itself. */
+.paper { margin: 0; width: min(300px, 46vw); align-self: center; }
+.paper img { width: 100%; aspect-ratio: 1275 / 1650; border-radius: 6px; background: #FFFFFF; box-shadow: var(--phone-shadow); }
+.paper.back { width: min(250px, 38vw); margin-top: 56px; transform: rotate(3deg); }
+.guide-step .shots .paper { width: min(260px, 42vw); }
 .feature ul { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 12px; }
 .feature li { display: grid; grid-template-columns: 26px 1fr; gap: 10px; color: var(--text-2); }
 .feature li::before {
@@ -322,7 +327,7 @@ section { scroll-margin-top: 72px; }
   .phones .phone:nth-child(1) { transform: rotate(-5deg) translate(16px, 10px); }
   .phones .phone:nth-child(2) { transform: rotate(4deg) translate(-16px, -16px); }
   .float-card { transform: translateX(-50%); }
-  .feature-media .phone.small { display: none; }
+  .feature-media .phone.small, .feature-media .paper.back { display: none; }
   .bar-row { grid-template-columns: 1fr; gap: 6px; }
 }
 
