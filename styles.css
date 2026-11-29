@@ -331,3 +331,26 @@ section { scroll-margin-top: 72px; }
 @media (max-width: 920px) {
   .hero-grid, .feature, .guide-step, .stats, .steps, .cards, .privacy-grid, .support-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Legal pages */
+.legal { max-width: 760px; margin: 0 auto; padding-bottom: clamp(56px, 8vw, 96px); }
+.legal h2 { font-size: clamp(22px, 2.6vw, 28px); margin-top: 2em; }
+.legal h3 { font-size: 18px; margin-top: 1.5em; }
+.legal p, .legal li { color: var(--text-2); }
+.legal strong { color: var(--text); }
+.legal ul { padding-left: 1.2em; }
+.legal li { margin-bottom: 6px; }
+.legal .caps { font-size: 15px; letter-spacing: 0.01em; }
+.draft {
+  display: flex; gap: 12px; align-items: flex-start; margin: 8px 0 32px; padding: 16px 18px; border-radius: 16px;
+  background: var(--accent-soft); color: var(--text); font-size: 15px; line-height: 1.5;
+}
+.draft strong { color: var(--accent-strong); }
+.ph { background: var(--surface-2); border: 1px dashed var(--line); border-radius: 6px; padding: 0 6px; font-style: normal; white-space: nowrap; }
+.legal-list { display: grid; gap: 16px; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 24px; }
+.legal-list a { text-decoration: none; color: var(--text); }
+.legal-list a:hover h3 { color: var(--accent); }
+@media (max-width: 920px) { .legal-list { grid-template-columns: minmax(0, 1fr); } }
+.legal-hero .wrap > * { max-width: 760px; margin-inline: auto; }
+.legal-hero .wrap > .legal-list { max-width: none; }
+.legal-hero .eyebrow { display: flex; }

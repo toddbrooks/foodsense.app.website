@@ -5,6 +5,7 @@ The public website for foodsense, a private food and symptom log for iPhone that
 - `index.html`: landing page (purpose, features, privacy, FAQ)
 - `guide.html`: how to use the app, screen by screen
 - `support.html`: support contact and help
+- `legal/`: preliminary privacy policy, terms of use and medical disclaimer (`legal/privacy/`, `legal/terms/`, `legal/medical-disclaimer/`, the paths the app's Settings rows expect), adapted from the app repo's `docs/foodsense-legal-templates.md`; pending attorney review
 - `styles.css`: light and dark themes that follow the browser, from the app's design tokens
 - `site.js`: reveal-on-scroll (off with Reduce Motion)
 - `images/`: app screenshots in light and dark (`<name>-light.jpg`, `<name>-dark.jpg`), taken on the iOS Simulator from seeded sample data, and the app icon
