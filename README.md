@@ -1,0 +1,14 @@
+# foodsense website
+
+The public website for foodsense, a private food and symptom log for iPhone that shows patterns in your own data.
+
+- `index.html`: landing page (purpose, features, privacy, FAQ)
+- `guide.html`: how to use the app, screen by screen
+- `support.html`: support contact and help
+- `styles.css`: light and dark themes that follow the browser, from the app's design tokens
+- `site.js`: reveal-on-scroll (off with Reduce Motion)
+- `images/`: app screenshots in light and dark (`<name>-light.jpg`, `<name>-dark.jpg`), taken on the iOS Simulator from seeded sample data, and the app icon
+
+Static files, no build step and no third-party requests (no analytics, no web fonts, no trackers). Published with GitHub Pages from `main` at https://toddbrooks.github.io/foodsense.app.website/.
+
+Screenshots come from the app repo's `WebsiteScreenshots` UI test. Regenerate them there, then convert with `scripts/convert-screenshots.sh <png folder>`.
