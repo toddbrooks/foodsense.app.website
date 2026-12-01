@@ -215,16 +215,13 @@ section { scroll-margin-top: 72px; }
 /* Severity ramp chip row */
 .ramp { display: flex; gap: 6px; margin-top: 18px; flex-wrap: wrap; }
 .ramp span { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; font-weight: 700; font-size: 15px; }
-.ramp span:nth-child(1) { background: var(--sev-1); color: #1C1C1E; }
-.ramp span:nth-child(2) { background: var(--sev-2); color: #1C1C1E; }
-.ramp span:nth-child(3) { background: var(--sev-3); color: #FFFFFF; }
-.ramp span:nth-child(4) { background: var(--sev-4); color: #FFFFFF; }
-.ramp span:nth-child(5) { background: var(--sev-5); color: #FFFFFF; }
-@media (prefers-color-scheme: dark) {
-  .ramp span:nth-child(1), .ramp span:nth-child(2) { color: #FFFFFF; }
-  .ramp span:nth-child(3), .ramp span:nth-child(4), .ramp span:nth-child(5) { color: #1C1C1E; }
-}
-
+/* The severity squares always run light to dark, 1 to 5, as the app shows them in light mode: the app's dark mode
+   reverses its ramp for contrast, which reads as backwards on a page beside light-mode screenshots. */
+.ramp span:nth-child(1) { background: #BCABF1; color: #1C1C1E; }
+.ramp span:nth-child(2) { background: #9F85E5; color: #1C1C1E; }
+.ramp span:nth-child(3) { background: #7C58CA; color: #FFFFFF; }
+.ramp span:nth-child(4) { background: #613EA6; color: #FFFFFF; }
+.ramp span:nth-child(5) { background: #482880; color: #FFFFFF; }
 /* Card grid */
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow); }
