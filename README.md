@@ -12,4 +12,4 @@ The public website for foodsense, a private food and symptom log for iPhone that
 
 Static files, no build step and no third-party requests (no analytics, no web fonts, no trackers). Published with GitHub Pages from `main` at https://toddbrooks.github.io/foodsense.app.website/.
 
-Screenshots come from the app repo's `WebsiteScreenshots` UI test. Regenerate them there, then convert with `scripts/convert-screenshots.sh <png folder>`.
+Screenshots come from the app repo's `WebsiteScreenshots` UI test. Regenerate them there, then convert with `scripts/convert-screenshots.sh <png folder>`. Today's entries are placed relative to the time of the run; outside the day, set `FOODSENSE_SCREENSHOT_TZ` (for example `Australia/Brisbane`) so Today shows a midday, and `xcrun simctl status_bar <udid> override --time 9:41` for the status bar.
