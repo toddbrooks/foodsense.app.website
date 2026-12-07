@@ -58,7 +58,7 @@
         <figure class="phone">
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="images/insights-dark.jpg">
-            <img src="images/insights-light.jpg" width="603" height="1311" alt="Insights for the last 90 days: pattern cards such as Dairy to Abdominal pain/cramping, each with its evidence level.">
+            <img src="images/insights-light.jpg" width="603" height="1311" alt="Insights for the last 90 days: totals for meals logged, days with symptoms and patterns, and a chart of symptoms per week.">
           </picture>
         </figure>
         <div class="float-card" aria-hidden="true">
@@ -131,9 +131,10 @@
           <h3 style="font-size:clamp(26px,3vw,34px)">Log a meal in two taps.</h3>
           <p class="muted">One sheet for meals, symptoms and check-ins, with the save button always in reach.</p>
           <ul>
-            <li><span><strong>Foods as chips.</strong> Start with common trigger foods or add your own, with ready-made starter packs.</span></li>
+            <li><span><strong>Foods as chips, in groups.</strong> Common triggers first, then any starter pack you turn on, then your own. The foods you pick sit above <em>Log meal</em>, and a tap there takes one off.</span></li>
+            <li><span><strong>Favorites and Log again.</strong> A favorite logs in one tap. Log again picks a recent meal's foods, so you can add a note first.</span></li>
             <li><span><strong>Time chips.</strong> Now, 30 minutes to 2 hours ago, or any time up to 30 days back.</span></li>
-            <li><span><strong>Symptom severity from 1 to 5</strong>, each step with a number and a word, so color is never the only signal.</span></li>
+            <li><span><strong>Symptoms open in place.</strong> Pick one and its severity from 1 to 5, a note and <em>Log symptom</em> open right under it. Each step has a number and a word, so color is never the only signal.</span></li>
             <li><span><strong>Undo, not "Are you sure?"</strong> Every save and delete can be undone for a few seconds.</span></li>
           </ul>
           <div class="ramp" aria-label="Severity levels 1 to 5"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div>
@@ -142,13 +143,13 @@
           <figure class="phone">
             <picture>
               <source media="(prefers-color-scheme: dark)" srcset="images/capture-meal-dark.jpg">
-              <img src="images/capture-meal-light.jpg" width="603" height="1311" loading="lazy" alt="Capture in Meal mode: time chips, meal type and food chips, with two foods selected.">
+              <img src="images/capture-meal-light.jpg" width="603" height="1311" loading="lazy" alt="Capture in Meal mode: time chips, the meal type, Favorites, Log again and Common triggers, with Dairy and Gluten picked and shown above Log meal.">
             </picture>
           </figure>
           <figure class="phone small">
             <picture>
               <source media="(prefers-color-scheme: dark)" srcset="images/capture-symptom-dark.jpg">
-              <img src="images/capture-symptom-light.jpg" width="603" height="1311" loading="lazy" alt="Capture in Symptom mode: symptoms grouped by body system, one picked, with its severity set.">
+              <img src="images/capture-symptom-light.jpg" width="603" height="1311" loading="lazy" alt="Capture in Symptom mode: symptoms under their body system, one open with its severity, a note and Log symptom.">
             </picture>
           </figure>
         </div>
@@ -196,6 +197,7 @@
             <small>Example from sample data. The second row shows the first 13 of 65 meals.</small>
           </div>
           <ul>
+            <li><span><strong>One range for everything.</strong> Pick 7, 30 or 90 days, and the totals (meals logged, days with symptoms, patterns), the chart and the patterns all follow.</span></li>
             <li><span><strong>Early, Moderate or Strong</strong> describes how much data there is behind a pattern.</span></li>
             <li><span><strong>How we worked this out</strong> shows each meal and when the symptom followed.</span></li>
             <li><span><strong>Trends</strong> chart your symptoms over the last 7, 30 or 90 days, by day or, at 90 days, by week.</span></li>
@@ -211,7 +213,7 @@
           <figure class="phone small">
             <picture>
               <source media="(prefers-color-scheme: dark)" srcset="images/insights-dark.jpg">
-              <img src="images/insights-light.jpg" width="603" height="1311" loading="lazy" alt="Insights: a list of patterns over 90 days.">
+              <img src="images/insights-light.jpg" width="603" height="1311" loading="lazy" alt="Insights over 90 days: the totals and a chart of symptoms per week, then the patterns.">
             </picture>
           </figure>
         </div>
@@ -271,9 +273,9 @@
         <div>
           <div class="eyebrow">Water · optional</div>
           <h3 style="font-size:clamp(26px,3vw,34px)">See whether less water lines up with headaches.</h3>
-          <p class="muted">Turn on Water in Settings → Tracking and add the plain water you drank to each meal. foodsense adds it up over the day and looks for symptoms that follow meals on days with less water.</p>
+          <p class="muted">Turn on Water in Settings → Tracking, and a water card on Today counts your glasses. foodsense adds them up over the day and looks for symptoms that follow meals on days with less water.</p>
           <ul>
-            <li><span><strong>A glass on every meal.</strong> Quick amounts of 8, 16 or 24 fl oz, or 250, 500 or 750 ml, and a stepper for the rest.</span></li>
+            <li><span><strong>A tap per glass.</strong> Tap the empty glass to add one (8 fl oz, or 250 ml), or a full one to take it off, with Undo. Each glass keeps its time, and you can edit it in Logged today or History.</span></li>
             <li><span><strong>Less water → Headache</strong> shows up like any other pattern, with the meals it followed and the meals it didn't.</span></li>
             <li><span><strong>A day with no water recorded</strong> is left out, never counted as low.</span></li>
           </ul>
@@ -287,8 +289,8 @@
           </figure>
           <figure class="phone small">
             <picture>
-              <source media="(prefers-color-scheme: dark)" srcset="images/capture-water-dark.jpg">
-              <img src="images/capture-water-light.jpg" width="603" height="1311" loading="lazy" alt="Capture in Meal mode with 16 fl oz of water picked.">
+              <source media="(prefers-color-scheme: dark)" srcset="images/today-water-dark.jpg">
+              <img src="images/today-water-light.jpg" width="603" height="1311" loading="lazy" alt="Today's water card: Water today, a full glass for each glass logged and an empty glass to tap.">
             </picture>
           </figure>
         </div>
@@ -326,9 +328,10 @@
         <div>
           <div class="eyebrow">History</div>
           <h3 style="font-size:clamp(26px,3vw,34px)">Look back and see what followed.</h3>
-          <p class="muted">A month calendar marks the days with meals and symptoms. Pick a day and a visual indicator joins each meal to the symptoms that came within its window.</p>
+          <p class="muted">The month at a glance: a day with symptoms has its number in a square shaded by its most severe symptom, and a dot under it for each meal. Pick a day for its totals and entries, where a visual indicator joins each meal to the symptoms within its window.</p>
           <ul>
-            <li><span><strong>Search entries, or filter</strong> by food or by meals, symptoms and check-ins, and the calendar follows.</span></li>
+            <li><span><strong>Search and filter</strong> from the buttons beside the day: by food, or by meals, symptoms and check-ins, and the calendar follows.</span></li>
+            <li><span><strong>A symptom outside every meal's window</strong> says so, on History and on Today.</span></li>
             <li><span><strong>Edit, Log again or Delete</strong> any entry, with Undo.</span></li>
             <li><span><strong>Markers use shape and tone</strong>, so they still read without color.</span></li>
           </ul>
@@ -355,6 +358,7 @@
           <h3 style="font-size:clamp(26px,3vw,34px)">A reminder to check in after a meal.</h3>
           <p class="muted">A gentle nudge at the right time makes the difference between a guess and a pattern.</p>
           <ul>
+            <li><span><strong>One question at a time.</strong> Mood, energy, appetite and digestion, each level in words, then a summary where you can change any answer.</span></li>
             <li><span><strong>Up to three custom daily check-ins</strong>: morning, afternoon and evening, each at your own time.</span></li>
             <li><span><strong>On Today</strong>, a tile for each part of the day shows when you've checked in, and opens a check-in when it's time.</span></li>
             <li><span><strong>After-meal reminders</strong> after a food with a pattern, around when symptoms usually appear. Turn any of those foods off.</span></li>
@@ -365,7 +369,7 @@
           <figure class="phone">
             <picture>
               <source media="(prefers-color-scheme: dark)" srcset="images/capture-checkin-dark.jpg">
-              <img src="images/capture-checkin-light.jpg" width="603" height="1311" loading="lazy" alt="Capture in Check-in mode: mood, energy, appetite and digestion, each with a level from 1 to 5.">
+              <img src="images/capture-checkin-light.jpg" width="603" height="1311" loading="lazy" alt="Capture in Check-in mode: one question at a time, with each level from 1 (best) to 5 in words.">
             </picture>
           </figure>
         </div>
@@ -403,16 +407,16 @@
       <div class="gallery" tabindex="0" aria-label="Screenshots, scroll sideways">
         <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/onboarding-dark.jpg"><img src="images/onboarding-light.jpg" width="603" height="1311" loading="lazy" alt="The first onboarding question."></picture></div><figcaption>Get started<span>Three skippable questions</span></figcaption></figure>
         <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/today-dark.jpg"><img src="images/today-light.jpg" width="603" height="1311" loading="lazy" alt="Today."></picture></div><figcaption>Today<span>How you are since your last meal</span></figcaption></figure>
-        <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/capture-meal-dark.jpg"><img src="images/capture-meal-light.jpg" width="603" height="1311" loading="lazy" alt="Capture, Meal mode."></picture></div><figcaption>Log a meal<span>Foods, time and meal type</span></figcaption></figure>
-        <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/capture-symptom-dark.jpg"><img src="images/capture-symptom-light.jpg" width="603" height="1311" loading="lazy" alt="Capture, Symptom mode."></picture></div><figcaption>Log a symptom<span>With a severity from 1 to 5</span></figcaption></figure>
-        <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/capture-checkin-dark.jpg"><img src="images/capture-checkin-light.jpg" width="603" height="1311" loading="lazy" alt="Capture, Check-in mode."></picture></div><figcaption>Check in<span>Mood, energy, appetite, digestion</span></figcaption></figure>
-        <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/history-dark.jpg"><img src="images/history-light.jpg" width="603" height="1311" loading="lazy" alt="History, month calendar."></picture></div><figcaption>History<span>The month at a glance</span></figcaption></figure>
+        <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/capture-meal-dark.jpg"><img src="images/capture-meal-light.jpg" width="603" height="1311" loading="lazy" alt="Capture, Meal mode."></picture></div><figcaption>Log a meal<span>Meal type, then foods in groups</span></figcaption></figure>
+        <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/capture-symptom-dark.jpg"><img src="images/capture-symptom-light.jpg" width="603" height="1311" loading="lazy" alt="Capture, Symptom mode."></picture></div><figcaption>Log a symptom<span>Opens in place, severity 1 to 5</span></figcaption></figure>
+        <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/capture-checkin-dark.jpg"><img src="images/capture-checkin-light.jpg" width="603" height="1311" loading="lazy" alt="Capture, Check-in mode."></picture></div><figcaption>Check in<span>One question at a time</span></figcaption></figure>
+        <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/history-dark.jpg"><img src="images/history-light.jpg" width="603" height="1311" loading="lazy" alt="History, month calendar."></picture></div><figcaption>History<span>Each day shaded by its most severe symptom</span></figcaption></figure>
         <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/history-day-dark.jpg"><img src="images/history-day-light.jpg" width="603" height="1311" loading="lazy" alt="History, a day with a visual indicator."></picture></div><figcaption>A day in History<span>Meals joined to symptoms</span></figcaption></figure>
-        <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/insights-dark.jpg"><img src="images/insights-light.jpg" width="603" height="1311" loading="lazy" alt="Insights, pattern list."></picture></div><figcaption>Insights<span>Your patterns over 7, 30 or 90 days</span></figcaption></figure>
-        <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/insights-trends-dark.jpg"><img src="images/insights-trends-light.jpg" width="603" height="1311" loading="lazy" alt="Trends: symptoms per week over 90 days, and the most logged symptoms."></picture></div><figcaption>Trends<span>Symptoms over 7, 30 or 90 days</span></figcaption></figure>
+        <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/insights-dark.jpg"><img src="images/insights-light.jpg" width="603" height="1311" loading="lazy" alt="Insights: the totals and symptoms per week."></picture></div><figcaption>Insights<span>Trends over 7, 30 or 90 days</span></figcaption></figure>
+        <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/insights-trends-dark.jpg"><img src="images/insights-trends-light.jpg" width="603" height="1311" loading="lazy" alt="Insights scrolled to Patterns: each with its evidence level and bars for meals with and without the food."></picture></div><figcaption>Patterns<span>With and without each food</span></figcaption></figure>
         <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/pattern-detail-dark.jpg"><img src="images/pattern-detail-light.jpg" width="603" height="1311" loading="lazy" alt="A pattern's detail."></picture></div><figcaption>Pattern detail<span>With and without a food</span></figcaption></figure>
         <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/stool-picker-dark.jpg"><img src="images/stool-picker-light.jpg" width="603" height="1311" loading="lazy" alt="Logging a bowel movement by type, 1 to 7."></picture></div><figcaption>Bowel movements<span>Optional, by type from 1 to 7</span></figcaption></figure>
-        <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/capture-water-dark.jpg"><img src="images/capture-water-light.jpg" width="603" height="1311" loading="lazy" alt="Water on a meal in Capture."></picture></div><figcaption>Water<span>Optional, added to each meal</span></figcaption></figure>
+        <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/today-water-dark.jpg"><img src="images/today-water-light.jpg" width="603" height="1311" loading="lazy" alt="Today's water card."></picture></div><figcaption>Water<span>Optional, a glass at a time on Today</span></figcaption></figure>
         <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/program-test-dark.jpg"><img src="images/program-test-light.jpg" width="603" height="1311" loading="lazy" alt="A test day: the wait after step 1, with Log symptom and Feeling fine, and the three steps."></picture></div><figcaption>Reintroduction<span>One food, three steps, a wait after each</span></figcaption></figure>
         <figure><div class="phone"><img src="images/report-sheet-light.jpg" width="603" height="1311" loading="lazy" alt="The Insights report sheet: the period, an optional name and date of birth, and Create report."></div><figcaption>Insights report<span>A PDF for your health practitioner</span></figcaption></figure>
         <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/pattern-detail-how-dark.jpg"><img src="images/pattern-detail-how-light.jpg" width="603" height="1311" loading="lazy" alt="How we worked this out, for a pattern."></picture></div><figcaption>How we worked this out<span>Every step, in plain words</span></figcaption></figure>
