@@ -47,7 +47,8 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+/* overflow-x: clip on the root as well as body: iOS Safari ignores body alone and lets a phone pan sideways. */
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body {
   margin: 0;
@@ -116,7 +117,9 @@ p { margin: 0 0 1em; }
 .pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 25%, transparent); }
 
 /* Hero */
-.hero { position: relative; padding-block: clamp(48px, 8vw, 96px) clamp(40px, 6vw, 80px); isolation: isolate; }
+/* overflow-x: clip keeps the glows (which reach past the screen edge) from widening the page; unlike hidden, it
+   doesn't make the hero a scroll container, so the glows still spill above and below it. */
+.hero { position: relative; padding-block: clamp(48px, 8vw, 96px) clamp(40px, 6vw, 80px); isolation: isolate; overflow-x: clip; }
 .hero::before, .hero::after {
   content: ""; position: absolute; z-index: -1; border-radius: 50%; filter: blur(70px); pointer-events: none;
 }
