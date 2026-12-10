@@ -1,6 +1,6 @@
-# foodsense website
+# FoodSense website
 
-The public website for foodsense, a private food and symptom log for iPhone that shows patterns in your own data.
+The public website for FoodSense, a private food and symptom log for iPhone that shows patterns in your own data.
 
 - `index.html`: landing page (purpose, features, privacy, FAQ)
 - `guide.html`: how to use the app, screen by screen
