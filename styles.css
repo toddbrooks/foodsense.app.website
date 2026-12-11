@@ -1,4 +1,4 @@
-/* foodsense website: light and dark follow the browser (prefers-color-scheme). Colors come from the app's design
+/* FoodSense website: light and dark follow the browser (prefers-color-scheme). Colors come from the app's design
    tokens (indigo accent, violet severity ramp). System fonts only: no requests to any other site. */
 
 :root {
