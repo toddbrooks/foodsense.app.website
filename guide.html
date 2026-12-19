@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>How to use FoodSense</title>
-<meta name="description" content="A step-by-step guide to FoodSense: logging meals, water, symptoms and check-ins, Today, History, Insights, Learn, reminders, backups and privacy.">
+<meta name="description" content="A step-by-step guide to FoodSense: logging meals, water, symptoms and check-ins, Today, History, Insights, A closer look, Learn, Apple Health, FoodSense Plus, reminders, backups and privacy.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F6F5FB" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0E0E12" media="(prefers-color-scheme: dark)">
@@ -49,6 +49,8 @@
         <a href="#report">Share a report</a>
         <a href="#program">Elimination program</a>
         <a href="#learn">Learn</a>
+        <a href="#health">Apple Health</a>
+        <a href="#plus">FoodSense Plus</a>
         <a href="#settings">Reminders and backups</a>
       </nav>
     </div>
@@ -80,6 +82,7 @@
           <li>Tap <strong>＋</strong> (<em>Log</em>). The Log screen opens on <em>Log meal</em>.</li>
           <li>Check the time. <strong>Now</strong> is selected; pick an earlier time or a past day if you're catching up (new entries can go back 30 days).</li>
           <li>Check the meal type. It follows the time of day, and you can change it.</li>
+          <li>If you like, pick a <strong>Portion</strong> for the whole meal: Small, Medium or Large. It's optional; tap it again to clear it.</li>
           <li>Tap the foods in the meal. They're tiles in cards: <em>Common triggers</em>, any starter pack you've turned on, and <em>Your triggers</em>. The foods you pick show above <strong>Log meal</strong>; tap one there to take it off.</li>
           <li>Tap <strong>Log meal</strong>. You have a few seconds to <strong>Undo</strong>.</li>
         </ol>
@@ -89,7 +92,7 @@
         <p class="muted">If you've turned on <strong>Water</strong> in Settings → Tracking, Today shows a water card. Tap the empty glass to add a glass (8 fl oz, or 250 ml), or a full one to take it off. Each glass keeps its time; edit it in Logged today. Glasses add up over the day, and FoodSense looks for symptoms after meals on days with less water. <em>About water</em> in Learn explains how.</p>
       </div>
       <div class="shots">
-        <figure class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/capture-meal-dark.jpg"><img src="images/capture-meal-light.jpg" width="603" height="1311" alt="Log meal with two foods selected." loading="lazy"></picture></figure>
+        <figure class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/capture-meal-dark.jpg"><img src="images/capture-meal-light.jpg" width="603" height="1311" alt="Log meal with a Medium portion and two foods selected." loading="lazy"></picture></figure>
       </div>
     </section>
 
@@ -119,9 +122,13 @@
         <h2 id="g-checkin">Check in</h2>
         <p class="muted">A check-in records how you feel overall, one question at a time: mood, energy, appetite and digestion. Tap the level that fits, where 1 is best and 5 is worst, or <strong>Skip</strong>. The summary then shows your answers: tap any one to change it, and tap <strong>Log check-in</strong>.</p>
         <p class="muted">Set up to three daily check-in reminders, morning, afternoon and evening, in Settings → Notifications.</p>
+        <h3>Anything about today?</h3>
+        <p class="muted">In the evening, the check-in asks one more question: <em>Anything about today?</em> Pick any tags that apply, <em>Alcohol</em>, <em>Period</em>, <em>Short sleep last night</em>, <em>Stressed</em> or <em>Unwell</em>, or <em>None of these</em>, then tap <strong>Next</strong>. <strong>Skip</strong> saves no tags for this day. Tagging is free; with Plus, <em>A closer look</em> on each pattern compares tagged days with the others.</p>
+        <p class="muted">If you've connected Apple Health, last night's sleep shows under the tags, and Insights uses it instead of the <em>Short sleep last night</em> tile. If you haven't, <em>Use sleep from Apple Health</em> offers <strong>Connect</strong> and <strong>Not now</strong>.</p>
       </div>
       <div class="shots">
         <figure class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/capture-checkin-dark.jpg"><img src="images/capture-checkin-light.jpg" width="603" height="1311" alt="Log check-in, one question at a time." loading="lazy"></picture></figure>
+        <figure class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/checkin-tags-dark.jpg"><img src="images/checkin-tags-light.jpg" width="603" height="1311" alt="The evening check-in's day tags, with last night's sleep from Apple Health." loading="lazy"></picture></figure>
       </div>
     </section>
 
@@ -152,6 +159,7 @@
         <ul>
           <li>Pick a day to see its totals and entries. The <strong>time gutter</strong> on the left joins each meal to the symptoms that came within its window; a symptom outside every window says so.</li>
           <li>The chips above the calendar (meals, symptoms, check-ins or a food) show which days match. Tap any day to see everything you logged that day. Tap the search button beside the day to search your entries.</li>
+          <li>With Apple Health connected, a line under the day's totals shows its sleep, steps, resting heart rate and HRV.</li>
         </ul>
       </div>
       <div class="shots">
@@ -164,17 +172,25 @@
       <div>
         <div class="eyebrow">Step 7</div>
         <h2 id="g-insights">Insights</h2>
-        <p class="muted">Insights looks at the last 7, 30 or 90 days: pick the range at the top, and everything follows. Trends starts with your meals logged, days with symptoms and patterns, and at 90 days shows one bar per week. Each pattern names a food and a symptom, and says how many meals the symptom followed, with and without that food.</p>
+        <p class="muted">Insights looks at the last 7, 30 or 90 days, or <strong>All</strong> your entries with Plus: pick the range at the top, and everything follows. Trends starts with your meals logged, days with symptoms and patterns, and shows one bar per week at 90 days and one per month over All. Each pattern names a food and a symptom, and says how many meals the symptom followed, with and without that food.</p>
         <ul>
           <li><strong>Early, Moderate, Strong</strong>: how much data there is behind the pattern, shown as one to three dots.</li>
           <li>Tap a pattern for the detail: a timing band, <em>How we worked this out</em> and the guide for that food.</li>
           <li><strong>Trends</strong> shows how your symptoms changed over the period.</li>
         </ul>
+        <h3>A closer look (Plus)</h3>
+        <p class="muted">On a pattern's detail, <em>A closer look</em> shows how much more often the symptom was logged after meals with the food than after meals without it, with the range the data allows. Below that:</p>
+        <ul>
+          <li><strong>By portion of the meal</strong>: how often it followed Small, Medium and Large portions. Add a portion when you log meals to see it.</li>
+          <li><strong>Day tags</strong>: when the symptom followed more often on days you tagged, the card says those days may be part of the pattern too. With Apple Health connected, its sleep and period days count; on dates without a Health value, your tags do.</li>
+        </ul>
+        <p class="muted">Without Plus, the card says what it would show, and tapping it opens <em>What Plus includes</em>.</p>
         <div class="tip"><strong>Remember:</strong> a pattern is a correlation in your own data. It doesn't show a cause. It's worth talking through with your health coach or practitioner.</div>
       </div>
       <div class="shots">
         <figure class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/insights-dark.jpg"><img src="images/insights-light.jpg" width="603" height="1311" alt="Insights: the totals and a chart of symptoms per week." loading="lazy"></picture></figure>
-        <figure class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/pattern-detail-dark.jpg"><img src="images/pattern-detail-light.jpg" width="603" height="1311" alt="A pattern's detail." loading="lazy"></picture></figure>
+        <figure class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/insights-all-dark.jpg"><img src="images/insights-all-light.jpg" width="603" height="1311" alt="Insights over All, with symptoms per month." loading="lazy"></picture></figure>
+        <figure class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/closer-look-dark.jpg"><img src="images/closer-look-light.jpg" width="603" height="1311" alt="A closer look on a pattern's detail." loading="lazy"></picture></figure>
       </div>
     </section>
 
@@ -202,7 +218,7 @@
       <div>
         <div class="eyebrow">Step 9</div>
         <h2 id="g-program">Run an elimination and reintroduction program</h2>
-        <p class="muted">When you'd like a more structured look at a few foods, take them out for a while, then bring them back one at a time. Start from Insights → Programs.</p>
+        <p class="muted">When you'd like a more structured look at a few foods, take them out for a while, then bring them back one at a time. Start from Insights → Programs. Starting a program is part of Plus.</p>
         <ol>
           <li>Choose the foods to remove. Foods from your own patterns come first.</li>
           <li>Answer the safety check for each food. A food that has caused a serious reaction, such as hives, swelling of the lips or tongue, trouble breathing or faintness, isn't offered for testing.</li>
@@ -231,15 +247,57 @@
       </div>
     </section>
 
-    <section class="guide-step reveal" id="settings" aria-labelledby="g-settings">
+    <section class="guide-step reveal" id="health" aria-labelledby="g-health">
       <div>
         <div class="eyebrow">Step 11</div>
+        <h2 id="g-health">Connect Apple Health (Plus, iPhone)</h2>
+        <p class="muted">FoodSense can read sleep, period (menstrual flow), steps, resting heart rate and heart rate variability from Apple Health. It keeps one summary a day, never Health's own records, and it never writes to Apple Health.</p>
+        <ol>
+          <li>In Settings, go to <strong>Apple Health</strong> and tap <strong>Connect</strong>, or tap <strong>Connect</strong> under <em>Use sleep from Apple Health</em> in the evening check-in.</li>
+          <li>Choose what to allow in Apple's sheet.</li>
+          <li>If you have more than one profile, FoodSense asks which one to read into. Health is read into one profile only.</li>
+        </ol>
+        <p class="muted">FoodSense reads back to your first entry, then again when you open the app and after each evening check-in. History shows a Health line for each day, and <em>A closer look</em> uses sleep and period days.</p>
+        <ul>
+          <li><strong>Disconnect</strong> stops reading at once. Days already read stay in FoodSense. You can change access in the Health app.</li>
+          <li><strong>Remove values read from Apple Health</strong> deletes them from FoodSense on this iPhone and keeps your day tags, with Undo.</li>
+          <li><strong>Health values stay on this device.</strong> They don't sync to iCloud, and each device reads its own from Apple Health. They're in a backup or export only when you save one.</li>
+        </ul>
+        <div class="tip"><strong>Nothing in History?</strong> Check FoodSense's access in the Health app: iOS doesn't tell apps what you allowed.</div>
+      </div>
+      <div class="shots">
+        <figure class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/settings-health-dark.jpg"><img src="images/settings-health-light.jpg" width="603" height="1311" alt="Settings, Apple Health, connected." loading="lazy"></picture></figure>
+        <figure class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/history-health-dark.jpg"><img src="images/history-health-light.jpg" width="603" height="1311" alt="A day in History with its Health line." loading="lazy"></picture></figure>
+      </div>
+    </section>
+
+    <section class="guide-step reveal" id="plus" aria-labelledby="g-plus">
+      <div>
+        <div class="eyebrow">Step 12</div>
+        <h2 id="g-plus">FoodSense Plus</h2>
+        <p class="muted">A one-time purchase. No subscription. Plus adds <em>A closer look</em> at your patterns and Insights over all your entries, Apple Health, the elimination and reintroduction program, and unlimited custom triggers. Logging, History, Insights for 7, 30 and 90 days, the report, backups and your action plan stay free.</p>
+        <ol>
+          <li>Tap a Plus feature, such as <em>All</em> on Insights, or go to Settings → FoodSense Plus.</li>
+          <li><em>What Plus includes</em> shows each feature and the price from the App Store. Tap <strong>Buy</strong> and confirm with Apple.</li>
+          <li>On a new iPhone, or after reinstalling, tap <strong>Restore purchases</strong> in Settings → FoodSense Plus.</li>
+        </ol>
+        <p class="muted">Plus works with Family Sharing. It applies to the store you buy it from, so it doesn't transfer between iOS and Android.</p>
+      </div>
+      <div class="shots">
+        <figure class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/plus-dark.jpg"><img src="images/plus-light.jpg" width="603" height="1311" alt="What Plus includes." loading="lazy"></picture></figure>
+      </div>
+    </section>
+
+    <section class="guide-step reveal" id="settings" aria-labelledby="g-settings">
+      <div>
+        <div class="eyebrow">Step 13</div>
         <h2 id="g-settings">Reminders, backups and privacy</h2>
         <ul>
           <li><strong>Notifications:</strong> daily check-ins, meal reminders, after-meal reminders after a food with a pattern, around when symptoms usually appear (turn any of those foods off), and a weekly summary.</li>
           <li><strong>Export backup:</strong> an encrypted file protected by a passphrase you choose. Keep the passphrase safe: without it the backup can't be opened.</li>
           <li><strong>iCloud sync:</strong> optional, to your private iCloud database.</li>
-          <li><strong>Tracking:</strong> turn on <em>Bowel movements</em> to log stool type, or <em>Water</em> to add the water you drink to each meal, in fl oz or ml. Turning either off hides those entries and leaves them out of Insights, but keeps them.</li>
+          <li><strong>Tracking:</strong> turn on <em>Bowel movements</em> to log stool type, or <em>Water</em> to log the water you drink with Today's water card, in fl oz or ml. Turning either off hides those entries and leaves them out of Insights, but keeps them.</li>
+          <li><strong>FoodSense Plus:</strong> your plan, <em>Restore purchases</em>, and what Plus includes.</li>
           <li><strong>Data retention:</strong> off by default, or 1, 2 or 5 years. FoodSense offers a backup before anything is removed.</li>
           <li><strong>Safety:</strong> keep an action plan with your contacts in Settings → Safety.</li>
           <li><strong>Share crash reports:</strong> on by default, never with anything you've logged, and you can turn it off.</li>
