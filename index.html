@@ -233,6 +233,7 @@
             <li><span><strong>Day tags.</strong> When a symptom followed more often on days you tagged, say, <em>Short sleep last night</em>, the card says those days may be part of the pattern too.</span></li>
             <li><span><strong>Sleep and period from Apple Health</strong>, if you connect it, count alongside your own tags.</span></li>
           </ul>
+          <p class="muted">A pattern is a correlation in your own data, worth talking through with your health coach or practitioner.</p>
         </div>
         <div class="feature-media">
           <figure class="phone">
@@ -364,7 +365,7 @@
             <li><span><strong>Filter and search</strong>: chips above the calendar show the days with meals, symptoms, check-ins or a food, and the search button beside the day finds any entry.</span></li>
             <li><span><strong>A symptom outside every meal's window</strong> says so, on History and on Today.</span></li>
             <li><span><strong>Edit, Log again or Delete</strong> any entry, with Undo.</span></li>
-            <li><span><strong>A Health line for each day</strong> if you connect Apple Health: sleep, steps, resting heart rate and HRV, as numbers only.</span></li>
+            <li><span><strong>A Health line</strong> on each day with values from Apple Health, if you connect it: sleep, steps, resting heart rate and HRV, as numbers only.</span></li>
             <li><span><strong>Markers use shape and tone</strong>, so they still read without color.</span></li>
           </ul>
         </div>
@@ -388,12 +389,12 @@
         <div>
           <div class="eyebrow">Apple Health · Plus · iPhone</div>
           <h3 style="font-size:clamp(26px,3vw,34px)">Sleep and period days, next to your patterns.</h3>
-          <p class="muted">Connect Apple Health in Settings or from the evening check-in, and FoodSense reads sleep, period, steps, resting heart rate and heart rate variability into one summary a day, on your iPhone. It only reads: FoodSense never writes to Apple Health.</p>
+          <p class="muted">Connect Apple Health in Settings or from the evening check-in, and FoodSense reads sleep, period, steps, resting heart rate and heart rate variability into one summary a day, on your iPhone. FoodSense only reads from Apple Health. It doesn't write to it.</p>
           <ul>
-            <li><span><strong>In History</strong>, each day shows a Health line: <em>Slept 5 h 40 min · 8,204 steps · Resting heart rate 58 bpm · HRV 42 ms</em>.</span></li>
+            <li><span><strong>In History</strong>, each day with values from Apple Health shows a Health line: <em>Slept 5 h 40 min · 8,204 steps · Resting heart rate 58 bpm · HRV 42 ms</em>.</span></li>
             <li><span><strong>In <em>A closer look</em></strong>, sleep and period days from Apple Health join your day tags. On a date with a Health value, that value counts; on other dates, your tag does.</span></li>
-            <li><span><strong>In the evening check-in</strong>, last night's sleep shows under <em>Anything about today?</em></span></li>
-            <li><span><strong>Yours to stop.</strong> Disconnect any time, and the days already read stay. <em>Remove values read from Apple Health</em> deletes them from FoodSense, with Undo. Apple Health's own records are never touched.</span></li>
+            <li><span><strong>In the evening check-in</strong>, last night's sleep, when Apple Health has it, shows under <em>Anything about today?</em></span></li>
+            <li><span><strong>Yours to stop.</strong> Disconnect any time, and the days already read stay. <em>Remove values read from Apple Health</em> disconnects and deletes them from FoodSense, with Undo. Apple Health's own records are never touched.</span></li>
           </ul>
         </div>
         <div class="feature-media">
@@ -419,7 +420,7 @@
           <p class="muted">A gentle nudge at the right time makes the difference between a guess and a pattern.</p>
           <ul>
             <li><span><strong>One question at a time.</strong> Mood, energy, appetite and digestion, each level in words, then a summary where you can change any answer.</span></li>
-            <li><span><strong>Anything about today?</strong> In the evening check-in, tag the day: <em>Alcohol</em>, <em>Period</em>, <em>Short sleep last night</em>, <em>Stressed</em> or <em>Unwell</em>, or <em>None of these</em>. Tagging is free. With Plus, a pattern's <em>A closer look</em> shows how often the symptom followed on tagged days and on other days.</span></li>
+            <li><span><strong>Anything about today?</strong> In the evening check-in, tag the day: <em>Alcohol</em>, <em>Period</em>, <em>Short sleep last night</em>, <em>Stressed</em> or <em>Unwell</em>, or <em>None of these</em>. Tagging is free. With Plus, a pattern's <em>A closer look</em> shows tagged days when the symptom followed more often on them.</span></li>
             <li><span><strong>Up to three custom daily check-ins</strong>: morning, afternoon and evening, each at your own time.</span></li>
             <li><span><strong>On Today</strong>, a tile for each part of the day shows when you've checked in, and opens a check-in when it's time.</span></li>
             <li><span><strong>After-meal reminders</strong> after a food with a pattern, around when symptoms usually appear. Turn any of those foods off.</span></li>
@@ -558,7 +559,7 @@
           <div><h3>No account, no sign-up</h3><p>Open the app and start logging. There's nothing to register and no password to forget.</p></div>
           <div><h3>Optional iCloud sync</h3><p>Turn it on to keep a second iPhone in step. Entries go to your private iCloud database, which only your Apple account can read.</p></div>
           <div><h3>Encrypted backups</h3><p>Export a backup protected by a passphrase you choose, save it where you like, and restore it on a new phone.</p></div>
-          <div><h3>Apple Health stays on this iPhone</h3><p>If you connect it, FoodSense reads one summary a day and never writes to Apple Health. Health values don't sync to iCloud and never go into crash reports. They leave your iPhone only in a backup or export you save.</p></div>
+          <div><h3>Health values stay on this iPhone</h3><p>If you connect Apple Health, FoodSense keeps one summary a day. It only reads from Apple Health; it doesn't write to it. Health values don't sync to iCloud and never go into crash reports. They're included when you export a backup or your data.</p></div>
           <div><h3>Crash reports you control</h3><p>Crash reports help fix bugs. They aren't linked to you, never include what you log, and you can turn them off in Settings.</p></div>
         </div>
         <p style="position:relative;z-index:1;margin:28px 0 0"><a href="legal/privacy/" style="color:#FFFFFF;font-weight:650">Read the privacy policy →</a></p>
@@ -626,7 +627,7 @@
         </details>
         <details>
           <summary>Does FoodSense read Apple Health?</summary>
-          <p>Only if you connect it, with Plus. FoodSense reads sleep, period (menstrual flow), steps, resting heart rate and heart rate variability, and keeps one summary a day on your iPhone, never Health's own records. It never writes to Apple Health. Health values don't sync to iCloud and never go into crash reports; they're in a backup or export only when you save one. Disconnect in Settings any time, or remove the values read.</p>
+          <p>Only if you connect it, with Plus. FoodSense reads sleep, period (menstrual flow), steps, resting heart rate and heart rate variability, and keeps one summary a day on your iPhone, never Health's own records. It doesn't write to Apple Health. Health values don't sync to iCloud and never go into crash reports. They're included when you export a backup or your data. Disconnect in Settings any time, or remove the values read.</p>
         </details>
         <details>
           <summary>Is there an Android version?</summary>

@@ -123,8 +123,8 @@
         <p class="muted">A check-in records how you feel overall, one question at a time: mood, energy, appetite and digestion. Tap the level that fits, where 1 is best and 5 is worst, or <strong>Skip</strong>. The summary then shows your answers: tap any one to change it, and tap <strong>Log check-in</strong>.</p>
         <p class="muted">Set up to three daily check-in reminders, morning, afternoon and evening, in Settings → Notifications.</p>
         <h3>Anything about today?</h3>
-        <p class="muted">In the evening, the check-in asks one more question: <em>Anything about today?</em> Pick any tags that apply, <em>Alcohol</em>, <em>Period</em>, <em>Short sleep last night</em>, <em>Stressed</em> or <em>Unwell</em>, or <em>None of these</em>, then tap <strong>Next</strong>. <strong>Skip</strong> saves no tags for this day. Tagging is free; with Plus, <em>A closer look</em> on each pattern compares tagged days with the others.</p>
-        <p class="muted">If you've connected Apple Health, last night's sleep shows under the tags, and Insights uses it instead of the <em>Short sleep last night</em> tile. If you haven't, <em>Use sleep from Apple Health</em> offers <strong>Connect</strong> and <strong>Not now</strong>.</p>
+        <p class="muted">In the evening, the check-in asks one more question: <em>Anything about today?</em> Pick any tags that apply, <em>Alcohol</em>, <em>Period</em>, <em>Short sleep last night</em>, <em>Stressed</em> or <em>Unwell</em>, or <em>None of these</em>, then tap <strong>Next</strong>. <strong>Skip</strong> saves no tags for this day. Tagging is free; with Plus, a pattern's <em>A closer look</em> shows tagged days when the symptom followed more often on them.</p>
+        <p class="muted">If you've connected Apple Health and it has last night's sleep, it shows under the tags, and Insights uses it instead of the <em>Short sleep last night</em> tile. If you haven't, <em>Use sleep from Apple Health</em> offers <strong>Connect</strong> and <strong>Not now</strong>.</p>
       </div>
       <div class="shots">
         <figure class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="images/capture-checkin-dark.jpg"><img src="images/capture-checkin-light.jpg" width="603" height="1311" alt="Log check-in, one question at a time." loading="lazy"></picture></figure>
@@ -159,7 +159,7 @@
         <ul>
           <li>Pick a day to see its totals and entries. The <strong>time gutter</strong> on the left joins each meal to the symptoms that came within its window; a symptom outside every window says so.</li>
           <li>The chips above the calendar (meals, symptoms, check-ins or a food) show which days match. Tap any day to see everything you logged that day. Tap the search button beside the day to search your entries.</li>
-          <li>With Apple Health connected, a line under the day's totals shows its sleep, steps, resting heart rate and HRV.</li>
+          <li>With Apple Health connected, a line under the day's totals shows its sleep, steps, resting heart rate and HRV, on days with values from Apple Health.</li>
         </ul>
       </div>
       <div class="shots">
@@ -251,17 +251,17 @@
       <div>
         <div class="eyebrow">Step 11</div>
         <h2 id="g-health">Connect Apple Health (Plus, iPhone)</h2>
-        <p class="muted">FoodSense can read sleep, period (menstrual flow), steps, resting heart rate and heart rate variability from Apple Health. It keeps one summary a day, never Health's own records, and it never writes to Apple Health.</p>
+        <p class="muted">FoodSense can read sleep, period (menstrual flow), steps, resting heart rate and heart rate variability from Apple Health. It keeps one summary a day, never Health's own records. It only reads from Apple Health; it doesn't write to it.</p>
         <ol>
-          <li>In Settings, go to <strong>Apple Health</strong> and tap <strong>Connect</strong>, or tap <strong>Connect</strong> under <em>Use sleep from Apple Health</em> in the evening check-in.</li>
+          <li>In Settings, under Tracking, find <strong>Apple Health</strong> and tap <strong>Connect</strong>, or tap <strong>Connect</strong> under <em>Use sleep from Apple Health</em> in the evening check-in.</li>
           <li>Choose what to allow in Apple's sheet.</li>
-          <li>If you have more than one profile, FoodSense asks which one to read into. Health is read into one profile only.</li>
+          <li>If you have more than one profile, FoodSense asks you to confirm the open one. Health is read into that profile only.</li>
         </ol>
-        <p class="muted">FoodSense reads back to your first entry, then again when you open the app and after each evening check-in. History shows a Health line for each day, and <em>A closer look</em> uses sleep and period days.</p>
+        <p class="muted">FoodSense reads back to your first entry, then again when you open the app and after each evening check-in. History shows a Health line on each day with values, and <em>A closer look</em> uses sleep and period days.</p>
         <ul>
           <li><strong>Disconnect</strong> stops reading at once. Days already read stay in FoodSense. You can change access in the Health app.</li>
-          <li><strong>Remove values read from Apple Health</strong> deletes them from FoodSense on this iPhone and keeps your day tags, with Undo.</li>
-          <li><strong>Health values stay on this device.</strong> They don't sync to iCloud, and each device reads its own from Apple Health. They're in a backup or export only when you save one.</li>
+          <li><strong>Remove values read from Apple Health</strong> disconnects, deletes them from FoodSense on this iPhone and keeps your day tags, with Undo.</li>
+          <li><strong>Health values stay on this device.</strong> They don't sync to iCloud, and each device reads its own from Apple Health. They're included when you export a backup or your data.</li>
         </ul>
         <div class="tip"><strong>Nothing in History?</strong> Check FoodSense's access in the Health app: iOS doesn't tell apps what you allowed.</div>
       </div>
